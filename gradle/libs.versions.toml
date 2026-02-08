@@ -5,8 +5,8 @@ slf4j = "2.0.12"
 logback = "1.4.14"
 junit = "5.10.1"
 lombok = "1.18.30"
-sqlserver="8.4.0.jre8"
-beansutils="1.8.3"
+sqlserver="11.2.0.jre8"
+beansutils="1.11.0"
 [libraries]
 # --- Core libs ---
 spring-core = { group = "org.springframework", name = "spring-core", version.ref = "spring" }
